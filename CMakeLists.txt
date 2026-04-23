@@ -3,4 +3,5 @@ project(proyecto_programacion_ii)
 
 set(CMAKE_CXX_STANDARD 26)
 
-add_executable(proyecto_programacion_ii main.cpp)
+add_executable(proyecto_programacion_ii main.cpp
+        includes/Persona.h)
